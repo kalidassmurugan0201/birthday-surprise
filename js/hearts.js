@@ -1,0 +1,1 @@
+setInterval(()=>{let h=document.createElement('div');h.innerHTML='❤️';h.style.position='fixed';h.style.left=Math.random()*100+'vw';h.style.top='-20px';h.style.transition='5s';document.body.appendChild(h);setTimeout(()=>h.style.top='110vh',50);setTimeout(()=>h.remove(),5200)},300);
